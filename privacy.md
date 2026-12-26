@@ -14,4 +14,4 @@ Per funzionare correttamente, il bot può memorizzare solo i dati strettamente n
 I dati vengono usati esclusivamente per erogare le funzionalità del bot (moderazione, economy, gestione fazioni/aziende e supporto). **Non vendiamo né condividiamo i dati con terze parti.**
 
 ## 3. Conservazione e Rimozione
-I dati vengono conservati finché sono necessari al funzionamento del server. Puoi richiedere la modifica o la cancellazione dei tuoi dati in qualsiasi momento aprendo un ticket di supporto nel server Discord di **Naples Life**.
+I dati vengono conservati finché sono necessari al funzionamento del server. Puoi richiedere la modifica o la cancellazione dei tuoi dati in qualsiasi momento aprendo un ticket di supporto nel server Discord di **italian Dream**.
