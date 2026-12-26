@@ -1,6 +1,6 @@
-# Informativa sulla Privacy – Bot Naples Life
+# Informativa sulla Privacy – Bot Italian Dream RP
 
-**Ultimo aggiornamento:** 24 dicembre 2026
+**Ultimo aggiornamento:** 25 dicembre 2026
 
 Questa informativa spiega quali dati raccoglie e come li utilizza il bot ufficiale di **Naples Life**.
 
